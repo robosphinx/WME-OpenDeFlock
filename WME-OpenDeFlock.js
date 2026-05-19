@@ -2,11 +2,10 @@
 // @name         WME Open DeFlock
 // @namespace    https://greasyfork.org/en/users/1365511-robosphinx
 // @version      2026.05.18.001
-// @description  Add quick link to this location on deflock.me map for quick reference of Flock Safety cameras.
+// @description  Adds a direct link to this location on the DeFlock map.
 // @author       robosphinx
 // @match        *://*.waze.com/*editor*
 // @exclude      *://*.waze.com/user/editor*
-// @icon         https://www.google.com/s2/favicons?sz=64&domain=waze.com
 // @grant        none
 // @license      GPLv3
 // @grant        none
